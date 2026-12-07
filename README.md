@@ -20,7 +20,7 @@ The projects gave me a glimpse of the practical use of machine learning algorith
 
 I used Generative AI tools, including ChatGPT, as additional resources to support my learning and project development throughout this course. I used AI to learn about concepts in machine learning, Python programming, find and fix coding mistakes, and better organize explanations of projects. I also utilised it to explain the algorithms' function and to interpret the results of the model evaluation. As I worked on assignments, I read through the suggestions, tried the code and looked at the output. The application of the Generative AI as an assisting tool was effective in enhancing my technical knowledge and the learning experience.
 
-Projects Completed in This Course
+#### Projects Completed in This Course
 
 Project 1 Chapter 1: Machine Learning Review
 
@@ -40,8 +40,6 @@ Project 7 Chapter 16: Natural Language Processing
 
 My Google Drive portfolio is organized by all 7 completed projects, assignments, and supporting files. The folder is available via the following link.
 
-View My Complete Project Portfolio on Google Drive
-(https://drive.google.com/drive/folders/1RKBWr39mEvOckDwcNms8Mf2XExURDyKc?usp=sharing)
-
+##### View My Complete Project Portfolio on Google Drive
 
 https://drive.google.com/drive/folders/1RKBWr39mEvOckDwcNms8Mf2XExURDyKc?usp=sharing
